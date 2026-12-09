@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Inscris-toi à la 2e édition d'Inuka Talent (chant, rap, slam) : remplis le formulaire en ligne."><meta name="theme-color" content="#14122B"><link rel="icon" type="image/png" href="./assets/logo-flame.png"><link rel="apple-touch-icon" href="./assets/logo-flame.png"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Inuka Talent"><meta property="og:title" content="Inscription · Inuka Talent"><meta property="og:description" content="Inscris-toi à la 2e édition d'Inuka Talent (chant, rap, slam) : remplis le formulaire en ligne."><meta name="twitter:card" content="summary_large_image">
+<title>Inscription · Inuka Talent</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#FBFAF8;--fg:#14122B;--mut:#5C5875;--line:#E6E3DA;--gold:#DDAE4A;--goldd:#8A6410;--card:#fff;--dark:#14122B;--err:#b00020}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.hdr{position:sticky;top:0;z-index:20;background:#000;color:#fff;border-bottom:1px solid #1d1d22}
+.hdr-in{max-width:1120px;margin:0 auto;padding:10px max(20px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font:800 20px 'Bricolage Grotesque',sans-serif;letter-spacing:.04em}
+.brand i{display:block;width:48px;height:56px;overflow:hidden;flex:0 0 auto}
+.brand i img{display:block;width:100px;max-width:none;margin:-6px 0 0 -24px}
+.brand em{color:var(--gold);font-style:normal}
+.nav-d{display:flex;gap:22px;font-size:13px;font-weight:600;letter-spacing:.06em}
+.back{font-size:13px;font-weight:600;letter-spacing:.06em;border:1px solid #3a3a44;padding:10px 14px;border-radius:6px;white-space:nowrap}
+.back:hover{border-color:var(--gold);color:var(--gold)}
+.band{background:var(--dark);color:#fff;padding:56px 0 64px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+.eb{font-size:13px;font-weight:600;letter-spacing:.14em;color:var(--gold)}
+h1{font:800 clamp(34px,6vw,56px)/1.05 'Bricolage Grotesque',sans-serif;margin:10px 0 14px;text-wrap:balance}
+.lead{max-width:60ch;color:#cfcbc2;margin:0}
+main{padding:0 0 72px}
+.grid{display:grid;grid-template-columns:1fr 1.35fr;gap:28px;margin-top:-34px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;min-width:0}
+.info{display:flex;flex-direction:column;gap:14px}
+.it{display:flex;gap:14px;align-items:flex-start}
+.ic{flex:0 0 42px;height:42px;border-radius:10px;background:#f4ecd6;display:grid;place-items:center;color:var(--goldd)}
+.it b{display:block;font:700 17px 'Bricolage Grotesque',sans-serif}
+.it span,.it a{color:var(--mut);font-size:15px;overflow-wrap:anywhere}
+.it a{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+h2{font:700 24px 'Bricolage Grotesque',sans-serif;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;min-width:0}
+label{font-size:14px;font-weight:600}
+input,select,textarea{font:inherit;font-size:16px;color:var(--fg);background:#fff;border:1px solid #cfcbc2;border-radius:8px;padding:12px 14px;width:100%;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--goldd);box-shadow:0 0 0 3px rgba(221,174,74,.35)}
+textarea{min-height:130px;resize:vertical}
+[aria-invalid=true]{border-color:var(--err)}
+.er{color:var(--err);font-size:13px;min-height:0}
+.ex[hidden]{display:none}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:14px 24px;border-radius:6px;font:600 15px Inter,sans-serif;border:0;cursor:pointer;text-align:center}
+.b1{background:#25D366;color:#0b3d1f}
+.b2{background:var(--dark);color:#fff}
+.b3{background:transparent;color:var(--fg);border:1px solid #cfcbc2}
+.b4{background:var(--gold);color:#14122B}
+.st{margin-top:16px;padding:12px 14px;border-radius:8px;font-size:14px;background:#f4ecd6;color:#5a4208}
+.st[hidden]{display:none}
+.st.ok{background:#e3f4e8;color:#0b3d1f}
+.note{font-size:13px;color:var(--mut);margin:14px 0 0}
+footer{background:var(--dark);color:#cfcbc2;text-align:center;padding:28px 20px;font-size:14px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.nav-d{display:none}}
+@media(max-width:560px){.row{grid-template-columns:1fr}.btn{width:100%}.brand{font-size:17px}}
+</style><style>
+/* ===== Animations Inuka Talent ===== */
+@media (prefers-reduced-motion:no-preference){
+html.js .rv{opacity:0;transform:translate3d(0,30px,0);transition:opacity .85s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .85s cubic-bezier(.2,.7,.2,1) var(--d,0s);will-change:opacity,transform}
+html.js .rv.rvz{transform:translate3d(0,22px,0) scale(.95)}
+html.js .rv.in{opacity:1;transform:none}
+@keyframes heroIn{from{opacity:0;transform:translate3d(0,26px,0)}to{opacity:1;transform:none}}
+@keyframes logoIn{from{opacity:0;transform:scale(.86) translate3d(0,14px,0)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-10px,0)}}
+@keyframes sweep{from{transform:translateX(-120%) skewX(-20deg)}to{transform:translateX(260%) skewX(-20deg)}}
+@keyframes pageIn{from{opacity:0}to{opacity:1}}
+html.js body{animation:pageIn .5s ease both}
+html.js .hero-tag{animation:heroIn .9s .15s cubic-bezier(.2,.7,.2,1) both}
+html.js .hero h1{animation:heroIn 1s .3s cubic-bezier(.2,.7,.2,1) both}
+html.js .hero-p{animation:heroIn 1s .5s cubic-bezier(.2,.7,.2,1) both}
+html.js .hero-btns{animation:heroIn 1s .7s cubic-bezier(.2,.7,.2,1) both}
+html.js .hero-logo{animation:logoIn 1.2s .5s cubic-bezier(.2,.7,.2,1) both}
+html.js .hero-logo img{animation:floaty 6s 1.8s ease-in-out infinite;filter:drop-shadow(0 12px 34px rgba(221,174,74,.35))}
+.btn:hover::after{animation:sweep .9s ease}
+}
+.btn{position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,filter .25s ease}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:translateX(-120%) skewX(-20deg);pointer-events:none}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(20,18,43,.28);filter:brightness(1.05)}
+.btn:active{transform:translateY(0)}
+.hdr{transition:box-shadow .3s ease,background .3s ease}
+.hdr .hdr-in{transition:padding .3s ease}
+.hdr.sc{box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.hdr.sc .hdr-in{padding-top:6px;padding-bottom:6px}
+.nav-d a,.nav-m a{transition:color .2s ease}
+.nav-d a:hover{color:#DDAE4A}
+#spb{position:fixed;top:0;left:0;right:0;height:3px;z-index:100;background:linear-gradient(90deg,#8A6410,#DDAE4A,#f3d98a);transform:scaleX(0);transform-origin:0 50%;pointer-events:none}
+section [style*="flex: 1 1 220px"],.pc,.c{transition:transform .35s ease}
+@media (hover:hover){section [style*="flex: 1 1 220px"]:hover,.pc:hover,.c:hover{transform:translateY(-6px)}
+.c img,.pc img,section [style*="flex: 1 1 220px"] img{transition:box-shadow .35s ease,filter .35s ease}
+.c:hover img,.pc:hover img,section [style*="flex: 1 1 220px"]:hover img{box-shadow:0 18px 38px rgba(20,18,43,.28);filter:saturate(1.08)}}
+</style>
+<style>
+@media(min-width:861px){.grid{grid-template-columns:1fr 1.6fr}}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.hint{font-size:13px;color:var(--mut)}
+input[readonly]{background:#f6f4ef;color:var(--mut)}
+.cats{display:flex;flex-wrap:wrap;gap:10px}
+.cats label{display:flex;align-items:center;gap:8px;border:1px solid #cfcbc2;border-radius:8px;padding:12px 16px;cursor:pointer;font-weight:600}
+.cats input{width:auto;margin:0;accent-color:var(--goldd)}
+.cats label:has(input:checked){border-color:var(--goldd);background:#fbf3df}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:14px;line-height:1.5}
+.chk input{width:auto;margin:3px 0 0;accent-color:var(--goldd)}
+.steps{margin:0;padding-left:20px;color:var(--mut);font-size:15px;display:flex;flex-direction:column;gap:8px}
+.steps b{color:var(--fg)}
+.done[hidden]{display:none}
+.done{text-align:center;padding:12px 0}
+.done h2{font-size:28px;margin-bottom:8px}
+@media(max-width:860px){.row3{grid-template-columns:1fr}}
+</style>
+</head><body>
+<header class="hdr"><div class="hdr-in"><a class="brand" href="index.html"><img src="assets/logo-flame.png" alt="" width="36" height="46" style="display:block;height:46px;width:auto"><span>INUKA <em>TALENT</em></span></a>
+<nav class="nav-d" aria-label="Menu principal"><a href="index.html">ACCUEIL</a><a href="apropos.html">À PROPOS</a><a href="index.html#historique">HISTORIQUE</a><a href="index.html#partenaires">PARTENAIRES</a><a href="artistes.html">ARTISTES</a><a href="contact.html">CONTACT</a></nav>
+<a class="back" href="index.html">← RETOUR AU SITE</a></div></header>
+<div class="band"><div class="wrap"><div class="eb">INSCRIPTIONS · 2E ÉDITION</div><h1>Inscris-toi au concours</h1><p class="lead">Remplis ce formulaire pour t'inscrire à la 2e édition d'Inuka Talent. Catégories : chant, rap et slam. Date limite : 21 février 2027.</p></div></div>
+<main><div class="wrap"><div class="grid">
+<aside class="card info" aria-label="Comment s'inscrire">
+<div><b style="font:700 19px 'Bricolage Grotesque',sans-serif">Comment ça marche</b>
+<ol class="steps" style="margin-top:12px"><li><b>Remplis le formulaire</b> avec tes informations.</li><li><b>Règle les frais d'inscription</b> : 5 USD.</li><li><b>Envoie ta vidéo</b> de prestation sur WhatsApp au +243 89 231 83 98.</li><li><b>Passe l'audition</b> devant le jury à Goma, à partir du 22 février 2027.</li></ol></div>
+<hr style="border:0;border-top:1px solid var(--line);width:100%;margin:4px 0">
+<div class="it"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></div><div><b>Une question ?</b><a href="https://wa.me/243892318398" target="_blank" rel="noopener">+243 89 231 83 98</a></div></div>
+<div><b style="font:700 17px 'Bricolage Grotesque',sans-serif">Prix de la 2e édition</b><p class="sub" style="margin:6px 0 0">1er : 1 000 USD · 2e : 500 USD · 3e : 200 USD</p></div>
+</aside>
+<section class="card" aria-labelledby="ft">
+<div id="fz"><h2 id="ft">Formulaire d'inscription</h2><p class="sub">Les champs marqués d'une étoile sont obligatoires.</p>
+<form id="ins" name="inscription" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+<input type="hidden" name="form-name" value="inscription">
+<input class="hp" type="text" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="row3"><div class="f"><label for="nom">Nom *</label><input id="nom" name="nom" autocomplete="family-name"><div class="er" id="e-nom"></div></div>
+<div class="f"><label for="postnom">Postnom</label><input id="postnom" name="postnom" autocomplete="additional-name"></div>
+<div class="f"><label for="prenom">Prénom *</label><input id="prenom" name="prenom" autocomplete="given-name"><div class="er" id="e-prenom"></div></div></div>
+<div class="row"><div class="f"><label for="naissance">Date de naissance *</label><input id="naissance" name="date_naissance" type="date" autocomplete="bday" min="1940-01-01"><div class="er" id="e-naissance"></div></div>
+<div class="f"><label for="age">Âge</label><input id="age" name="age" readonly tabindex="-1" placeholder="Calculé automatiquement"></div></div>
+<div class="f"><label for="lieu">Lieu de naissance *</label><input id="lieu" name="lieu_naissance" placeholder="Ex. Goma, Bukavu, Butembo…"><div class="er" id="e-lieu"></div></div>
+<div class="f"><label for="eglise">Église fréquentée *</label><input id="eglise" name="eglise" placeholder="Nom de l'église où vous priez (et la paroisse ou le quartier)"><div class="er" id="e-eglise"></div></div>
+<div class="f"><span style="font-size:14px;font-weight:600" id="lc">Catégorie *</span><div class="cats" role="radiogroup" aria-labelledby="lc"><label><input type="radio" name="categorie" value="Chant">Chant</label><label><input type="radio" name="categorie" value="Rap">Rap</label><label><input type="radio" name="categorie" value="Slam">Slam</label></div><div class="er" id="e-categorie"></div></div>
+<div class="row"><div class="f"><label for="tel">Téléphone WhatsApp *</label><input id="tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+243 …"><div class="er" id="e-tel"></div></div>
+<div class="f"><label for="ville">Ville de résidence</label><input id="ville" name="ville" autocomplete="address-level2"></div></div>
+<div class="f"><label for="email">Email (facultatif)</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email"><div class="er" id="e-email"></div></div>
+<div class="f"><label class="chk"><input type="checkbox" id="ok" name="accord" value="oui">Je confirme que mes informations sont exactes et je sais que l'inscription coûte 5 USD.</label><div class="er" id="e-ok"></div></div>
+<div class="btns"><button type="submit" class="btn b4" id="send">Envoyer mon inscription</button></div>
+<div class="st" id="st" role="status" aria-live="polite" hidden></div>
+</form></div>
+<div class="done" id="done" hidden tabindex="-1"><h2>Merci, <span id="dn"></span> !</h2><p class="sub">Ton inscription est bien enregistrée. Dernière étape : envoie ta vidéo de prestation sur WhatsApp et règle les frais de 5 USD.</p><div class="btns" style="justify-content:center"><a class="btn b1" id="wa2" href="https://wa.me/243892318398" target="_blank" rel="noopener">Envoyer ma vidéo sur WhatsApp</a></div></div>
+</section>
+</div></div></main>
+<footer style="background:#14122B;color:#cfcbc2;padding:48px 24px 32px;text-align:left"><div style="max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:32px"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px"><div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:20px;letter-spacing:.04em;color:#fff"><img src="./assets/logo-flame.png" alt="" width="28" height="36" style="display:block;height:36px;width:auto"><span>INUKA <span style="color:#DDAE4A">TALENT</span></span></div><div style="font-size:14px;line-height:1.6;max-width:320px">Gospel · tous les arts · détection de talents. Lève-toi !<br>Goma, Nord-Kivu, RDC</div></div><nav class="fl" style="display:flex;flex-wrap:wrap;gap:12px 28px;font-size:14px;font-weight:500"><a href="apropos.html">À propos</a><a href="index.html#concours">Concours</a><a href="artistes.html">Artistes</a><a href="contact.html">Contact</a></nav><nav class="fl" style="display:flex;flex-wrap:wrap;gap:12px 24px;font-size:14px;font-weight:500"><a href="https://www.facebook.com/profile.php?id=61591983191135" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/inuka.talent" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/channel/UCoCdAirmt5zh7qL_nyREYeA" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@inuka.talenta" target="_blank" rel="noopener">TikTok</a></nav></div><div style="border-top:1px solid #3A3752;padding-top:20px;font-size:13px;color:#A9A4C4">© 2026 Inuka Talent. Tous droits réservés.</div></div></footer>
+<script>
+(function(){
+var N='243892318398',$=function(i){return document.getElementById(i)},F=$('ins');
+var k=['nom','postnom','prenom','naissance','age','lieu','eglise','tel','ville','email'],f={};k.forEach(function(i){f[i]=$(i)});
+var t=new Date(),iso=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');f.naissance.max=iso;
+function age(){var v=f.naissance.value;if(!v)return '';var d=new Date(v+'T00:00:00'),n=new Date(),a=n.getFullYear()-d.getFullYear();if(n.getMonth()<d.getMonth()||(n.getMonth()===d.getMonth()&&n.getDate()<d.getDate()))a--;return a>=0&&a<120?a:''}
+function upAge(){var a=age();f.age.value=a===''?'':a+' ans'}
+f.naissance.addEventListener('input',upAge);f.naissance.addEventListener('change',upAge);
+function cat(){var c=F.querySelector('input[name=categorie]:checked');return c?c.value:''}
+function v(i){return f[i].value.trim()}
+function err(i,m){var e=$('e-'+i);if(e)e.textContent=m||'';var el=f[i]||(i==='ok'?$('ok'):null);if(el)el.setAttribute('aria-invalid',m?'true':'false')}
+function valid(){var first=null;function chk(i,c,m){err(i,c?'':m);if(!c&&!first)first=i}
+ chk('nom',v('nom'),'Indiquez votre nom.');chk('prenom',v('prenom'),'Indiquez votre prénom.');
+ var a=age();chk('naissance',v('naissance')&&a!==''&&a>=5,v('naissance')?'Vérifiez la date de naissance.':'Indiquez votre date de naissance.');
+ chk('lieu',v('lieu'),'Indiquez votre lieu de naissance.');chk('eglise',v('eglise'),"Indiquez l'église que vous fréquentez.");
+ chk('categorie',cat(),'Choisissez une catégorie.');
+ chk('tel',v('tel').replace(/\D/g,'').length>=9,'Indiquez un numéro de téléphone valide.');
+ chk('email',!v('email')||/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('email')),'Adresse email invalide.');
+ chk('ok',$('ok').checked,'Cochez cette case pour continuer.');
+ if(first){var el=first==='categorie'?F.querySelector('input[name=categorie]'):(first==='ok'?$('ok'):f[first]);el.focus()}return !first}
+function txt(){var nm=[v('nom'),v('postnom'),v('prenom')].filter(Boolean).join(' ');var s='Bonjour Inuka Talent, voici mon inscription à la 2e édition.\n\nNom complet : '+nm+'\nDate de naissance : '+v('naissance').split('-').reverse().join('/')+' ('+v('age')+')\nLieu de naissance : '+v('lieu')+'\nÉglise : '+v('eglise')+'\nCatégorie : '+cat()+'\nTéléphone : '+v('tel');if(v('ville'))s+='\nVille : '+v('ville');if(v('email'))s+='\nEmail : '+v('email');return s+'\n\nJe vous envoie ma vidéo de prestation.'}
+function say(m,c){var s=$('st');s.textContent=m;s.className='st'+(c?' '+c:'');s.hidden=false}
+F.addEventListener('input',function(e){var t=e.target;if(t.getAttribute('aria-invalid')==='true'){err(t.id,'')}if(t.name==='categorie')err('categorie','')});
+F.addEventListener('change',function(e){if(e.target.name==='categorie')err('categorie','');if(e.target.id==='ok')err('ok','')});
+function fini(){$('dn').textContent=v('prenom');$('wa2').href='https://wa.me/'+N+'?text='+encodeURIComponent(txt());$('fz').hidden=true;$('done').hidden=false;$('done').focus();scrollTo({top:$('done').getBoundingClientRect().top+scrollY-120,behavior:'smooth'})}
+F.addEventListener('submit',function(e){e.preventDefault();if(!valid())return;if(F['bot-field'].value)return;
+ upAge();var b=$('send');b.disabled=true;b.textContent='Envoi en cours…';
+ fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(F)).toString()})
+ .then(function(r){if(!r.ok)throw 0;fini()})
+ .catch(function(){$('wa2').href='https://wa.me/'+N+'?text='+encodeURIComponent(txt());say("L'enregistrement en ligne n'a pas abouti. Envoyez votre inscription par WhatsApp : le message est déjà rempli.");
+  var a=document.createElement('a');a.className='btn b1';a.style.marginTop='12px';a.target='_blank';a.rel='noopener';a.textContent='Envoyer mon inscription par WhatsApp';a.href=$('wa2').href;$('st').appendChild(document.createElement('br'));$('st').appendChild(a)})
+ .then(function(){b.disabled=false;b.textContent='Envoyer mon inscription'})});
+})();
+</script>
+<script>
+/* ===== Animations Inuka Talent ===== */
+(function(){
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var d=document,de=d.documentElement;
+/* barre de progression + en-tête */
+var bar=d.createElement('div');bar.id='spb';d.body.appendChild(bar);
+var hdr=d.querySelector('.hdr'),tk=false;
+function onS(){tk=false;var h=de.scrollHeight-innerHeight,y=scrollY||de.scrollTop;bar.style.transform='scaleX('+(h>0?Math.min(1,y/h):0)+')';if(hdr)hdr.classList.toggle('sc',y>24)}
+addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});onS();
+if(rm||!('IntersectionObserver' in window))return;
+de.classList.add('js');
+/* cibles d'apparition */
+var targets=[];
+function expand(el,depth){
+ if(!el||el.nodeType!==1||/^(SCRIPT|STYLE|NAV|BUTTON)$/.test(el.tagName)&&el.closest('.hdr'))return;
+ var cs=getComputedStyle(el),k=el.children.length;
+ if(depth<2&&k>=2&&(cs.display==='flex'||cs.display==='grid')){for(var i=0;i<k;i++)expand(el.children[i],depth+1)}
+ else targets.push(el)}
+d.querySelectorAll('section:not(.hero), main, footer').forEach(function(root){
+ for(var i=0;i<root.children.length;i++){var c=root.children[i];if(/^(SCRIPT|STYLE)$/.test(c.tagName))continue;
+  if(c.tagName==='DIV'||c.tagName==='FORM')expand(c,0);else targets.push(c)}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+targets.forEach(function(el){
+ if(el.id==='lb'||el.hidden)return;
+ var p=el.parentElement,idx=Array.prototype.indexOf.call(p.children,el);
+ el.style.setProperty('--d',(Math.min(idx%6,5)*0.09).toFixed(2)+'s');
+ el.classList.add('rv');if(el.tagName==='FIGURE'||el.querySelector(':scope>img'))el.classList.add('rvz');
+ io.observe(el)});
+setTimeout(function(){targets.forEach(function(el){el.classList.add('in')})},6000);
+/* compteurs */
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);count(e.target)})},{threshold:.6});
+function count(el){var raw=el.dataset.cv,m=raw.match(/^(\d[\d\s  ]*)(.*)$/);if(!m)return;
+ var sep=(raw.match(/[\s  ]/)||[' '])[0],to=parseInt(m[1].replace(/\D/g,''),10),suf=m[2],t0=performance.now(),dur=1500;
+ function f(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,sep)}
+ (function tick(t){var p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=f(Math.round(to*e))+suf;if(p<1)requestAnimationFrame(tick);else el.textContent=raw})(t0)}
+d.querySelectorAll('#historique div,#historique li span').forEach(function(el){
+ if(el.children.length)return;var t=el.textContent.trim();
+ if(/^\d[\d\s  ]*(\s?CDF)?$/.test(t)){el.dataset.cv=t;cio.observe(el)}});
+})();
+</script>
+<style>.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;font:600 14px Inter,system-ui,sans-serif;padding:12px 16px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);text-decoration:none}.wa:hover{filter:brightness(.95)}.fl a{color:inherit}.fl a:hover{color:#DDAE4A}@media(max-width:480px){.wa span{display:none}.wa{padding:14px}}</style><a class="wa" href="https://wa.me/243892318398" target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.1-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.400.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.1.5.2.5.3.100.200.1.800-.1 1.300z"/></svg><span>WhatsApp</span></a></body></html>
