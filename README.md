@@ -3,7 +3,7 @@
 Site statique (HTML/CSS/JS, sans build) du concours Inuka Talent, Goma, RDC.
 
 ## Structure
-- `index.html` accueil · `apropos.html` · `artistes.html` · `contact.html` · `404.html`
+- `index.html` accueil · `apropos.html` · `artistes.html` · `contact.html` · `inscription.html` · `404.html`
 - `assets/` logos et photos · `hero/` visuels du carrousel · `art/` images des artistes
 - `netlify.toml` configuration Netlify (cache, en-têtes de sécurité)
 - `robots.txt`
@@ -25,6 +25,11 @@ Alternative rapide sans GitHub : glisse-dépose le dossier sur https://app.netli
 ## Modifier le site
 - Nombre de candidats inscrits : dans `index.html`, cherche `INSCRITS=0,MAX=300` et change `INSCRITS`.
 - Chaque modification poussée sur GitHub redéploie automatiquement le site.
+
+## Inscriptions des candidats
+- `inscription.html` : formulaire (nom, postnom, prénom, date de naissance, âge calculé, lieu de naissance, église, catégorie chant/rap/slam, téléphone, ville, email).
+- Les inscriptions sont enregistrées par **Netlify Forms** (formulaire `inscription`). Sur Netlify : *Forms* → activer la détection des formulaires, puis redéployer. Les inscriptions apparaissent dans *Forms → inscription* (export CSV possible) ; ajoute une notification par email dans *Forms → Form notifications*.
+- Si l'envoi en ligne échoue, le candidat peut envoyer son inscription par WhatsApp (message déjà rempli).
 
 ## À faire une fois le domaine connu
 - Ajouter `<link rel="canonical">` et une image `og:image` (URL absolue), puis un `sitemap.xml`.
