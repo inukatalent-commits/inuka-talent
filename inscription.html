@@ -113,11 +113,11 @@ input[readonly]{background:#f6f4ef;color:var(--mut)}
 <header class="hdr"><div class="hdr-in"><a class="brand" href="index.html"><img src="assets/logo-flame.png" alt="" width="36" height="46" style="display:block;height:46px;width:auto"><span>INUKA <em>TALENT</em></span></a>
 <nav class="nav-d" aria-label="Menu principal"><a href="index.html">ACCUEIL</a><a href="apropos.html">À PROPOS</a><a href="index.html#historique">HISTORIQUE</a><a href="index.html#partenaires">PARTENAIRES</a><a href="artistes.html">ARTISTES</a><a href="contact.html">CONTACT</a></nav>
 <a class="back" href="index.html">← RETOUR AU SITE</a></div></header>
-<div class="band"><div class="wrap"><div class="eb">INSCRIPTIONS · 2E ÉDITION</div><h1>Inscris-toi au concours</h1><p class="lead">Remplis ce formulaire pour t'inscrire à la 2e édition d'Inuka Talent. Catégories : chant, rap et slam. Date limite : 21 février 2027.</p></div></div>
+<div class="band"><div class="wrap"><div class="eb">INSCRIPTIONS · 2E ÉDITION</div><h1>Inscris-toi au concours</h1><p class="lead">Paie 5 USD par Airtel Money, puis remplis ce formulaire pour t'inscrire à la 2e édition d'Inuka Talent. Catégories : chant, rap et slam. Date limite : 21 février 2027.</p></div></div>
 <main><div class="wrap"><div class="grid">
 <aside class="card info" aria-label="Comment s'inscrire">
 <div><b style="font:700 19px 'Bricolage Grotesque',sans-serif">Comment ça marche</b>
-<ol class="steps" style="margin-top:12px"><li><b>Remplis le formulaire</b> avec tes informations.</li><li><b>Règle les frais d'inscription</b> : 5 USD.</li><li><b>Envoie ta vidéo</b> de prestation sur WhatsApp au +243 89 231 83 98.</li><li><b>Passe l'audition</b> devant le jury à Goma, à partir du 22 février 2027.</li></ol></div>
+<ol class="steps" style="margin-top:12px"><li><b>Paie 5 USD par Airtel Money</b> au <b class="an">numéro Airtel Money d'Inuka Talent</b>. Garde l'ID de la transaction reçu par SMS.</li><li><b>Remplis le formulaire</b> avec tes informations et l'ID de la transaction.</li><li><b>Attends la confirmation</b> : nous vérifions ton paiement en 24 heures au plus.</li><li><b>Envoie ta vidéo</b> de prestation sur WhatsApp au +243 89 231 83 98, une fois l'inscription confirmée.</li><li><b>Passe l'audition</b> devant le jury à Goma, à partir du 22 février 2027.</li></ol></div>
 <hr style="border:0;border-top:1px solid var(--line);width:100%;margin:4px 0">
 <div class="it"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></div><div><b>Une question ?</b><a href="https://wa.me/243892318398" target="_blank" rel="noopener">+243 89 231 83 98</a></div></div>
 <div><b style="font:700 17px 'Bricolage Grotesque',sans-serif">Prix de la 2e édition</b><p class="sub" style="margin:6px 0 0">1er : 1 000 USD · 2e : 500 USD · 3e : 200 USD</p></div>
@@ -125,7 +125,7 @@ input[readonly]{background:#f6f4ef;color:var(--mut)}
 <section class="card" aria-labelledby="ft">
 <div id="fz"><h2 id="ft">Formulaire d'inscription</h2><p class="sub">Les champs marqués d'une étoile sont obligatoires.</p>
 <form id="ins" name="inscription" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
-<input type="hidden" name="form-name" value="inscription">
+<input type="hidden" name="form-name" value="inscription"><input type="hidden" name="subject" id="subj" value="Nouvelle inscription Inuka Talent">
 <input class="hp" type="text" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="row3"><div class="f"><label for="nom">Nom *</label><input id="nom" name="nom" autocomplete="family-name"><div class="er" id="e-nom"></div></div>
 <div class="f"><label for="postnom">Postnom</label><input id="postnom" name="postnom" autocomplete="additional-name"></div>
@@ -138,18 +138,23 @@ input[readonly]{background:#f6f4ef;color:var(--mut)}
 <div class="row"><div class="f"><label for="tel">Téléphone WhatsApp *</label><input id="tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+243 …"><div class="er" id="e-tel"></div></div>
 <div class="f"><label for="ville">Ville de résidence</label><input id="ville" name="ville" autocomplete="address-level2"></div></div>
 <div class="f"><label for="email">Email (facultatif)</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email"><div class="er" id="e-email"></div></div>
-<div class="f"><label class="chk"><input type="checkbox" id="ok" name="accord" value="oui">Je confirme que mes informations sont exactes et je sais que l'inscription coûte 5 USD.</label><div class="er" id="e-ok"></div></div>
+<div class="pay" style="border:1px solid #ecd9a8;background:#fbf6e8;border-radius:10px;padding:16px 16px 2px;margin:4px 0 14px"><b style="font:700 18px 'Bricolage Grotesque',sans-serif">Paiement Airtel Money · 5 USD</b><p class="hint" style="margin:4px 0 12px">Envoie 5 USD au <b class="an">numéro Airtel Money d'Inuka Talent</b>, puis recopie ici les informations du SMS de confirmation.</p>
+<div class="row"><div class="f"><label for="payeur">Numéro Airtel qui a payé *</label><input id="payeur" name="numero_airtel_payeur" type="tel" inputmode="tel" placeholder="+243 9…"><div class="er" id="e-payeur"></div></div>
+<div class="f"><label for="txid">ID de la transaction *</label><input id="txid" name="id_transaction" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Ex. MP261209.1234.A56789"><div class="er" id="e-txid"></div></div></div></div>
+<div class="f"><label class="chk"><input type="checkbox" id="ok" name="accord" value="oui">J'ai payé les 5 USD par Airtel Money et je confirme que mes informations sont exactes.</label><div class="er" id="e-ok"></div></div>
 <div class="btns"><button type="submit" class="btn b4" id="send">Envoyer mon inscription</button></div>
 <div class="st" id="st" role="status" aria-live="polite" hidden></div>
 </form></div>
-<div class="done" id="done" hidden tabindex="-1"><h2>Merci, <span id="dn"></span> !</h2><p class="sub">Ton inscription est bien enregistrée. Dernière étape : envoie ta vidéo de prestation sur WhatsApp et règle les frais de 5 USD.</p><div class="btns" style="justify-content:center"><a class="btn b1" id="wa2" href="https://wa.me/243892318398" target="_blank" rel="noopener">Envoyer ma vidéo sur WhatsApp</a></div></div>
+<div class="done" id="done" hidden tabindex="-1"><h2>Merci, <span id="dn"></span> !</h2><p class="sub">Ton inscription est bien reçue. Nous vérifions ton paiement Airtel Money (ID <b id="dt"></b>) : tu recevras la confirmation <b>dans les 24 heures</b> sur WhatsApp ou par email.</p><p class="sub">Après la confirmation, envoie ta vidéo de prestation sur WhatsApp au +243 89 231 83 98.</p><p class="hint">Pas de nouvelles après 24 heures ? <a id="wa2" href="https://wa.me/243892318398" target="_blank" rel="noopener" style="text-decoration:underline">Écris-nous sur WhatsApp</a>.</p></div>
 </section>
 </div></div></main>
 <footer style="background:#14122B;color:#cfcbc2;padding:48px 24px 32px;text-align:left"><div style="max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:32px"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px"><div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:20px;letter-spacing:.04em;color:#fff"><img src="./assets/logo-flame.png" alt="" width="28" height="36" style="display:block;height:36px;width:auto"><span>INUKA <span style="color:#DDAE4A">TALENT</span></span></div><div style="font-size:14px;line-height:1.6;max-width:320px">Gospel · tous les arts · détection de talents. Lève-toi !<br>Goma, Nord-Kivu, RDC</div></div><nav class="fl" style="display:flex;flex-wrap:wrap;gap:12px 28px;font-size:14px;font-weight:500"><a href="apropos.html">À propos</a><a href="index.html#concours">Concours</a><a href="artistes.html">Artistes</a><a href="contact.html">Contact</a></nav><nav class="fl" style="display:flex;flex-wrap:wrap;gap:12px 24px;font-size:14px;font-weight:500"><a href="https://www.facebook.com/profile.php?id=61591983191135" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/inuka.talent" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/channel/UCoCdAirmt5zh7qL_nyREYeA" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@inuka.talenta" target="_blank" rel="noopener">TikTok</a></nav></div><div style="border-top:1px solid #3A3752;padding-top:20px;font-size:13px;color:#A9A4C4">© 2026 Inuka Talent. Tous droits réservés.</div></div></footer>
 <script>
 (function(){
+var AIRTEL='';/* numéro Airtel Money d'Inuka Talent, ex. '+243 99 000 0000' */
 var N='243892318398',$=function(i){return document.getElementById(i)},F=$('ins');
-var k=['nom','postnom','prenom','naissance','age','lieu','eglise','tel','ville','email'],f={};k.forEach(function(i){f[i]=$(i)});
+if(AIRTEL)document.querySelectorAll('.an').forEach(function(e){e.textContent=AIRTEL});
+var k=['nom','postnom','prenom','naissance','age','lieu','eglise','tel','ville','email','payeur','txid'],f={};k.forEach(function(i){f[i]=$(i)});
 var t=new Date(),iso=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');f.naissance.max=iso;
 function age(){var v=f.naissance.value;if(!v)return '';var d=new Date(v+'T00:00:00'),n=new Date(),a=n.getFullYear()-d.getFullYear();if(n.getMonth()<d.getMonth()||(n.getMonth()===d.getMonth()&&n.getDate()<d.getDate()))a--;return a>=0&&a<120?a:''}
 function upAge(){var a=age();f.age.value=a===''?'':a+' ans'}
@@ -164,18 +169,20 @@ function valid(){var first=null;function chk(i,c,m){err(i,c?'':m);if(!c&&!first)
  chk('categorie',cat(),'Choisissez une catégorie.');
  chk('tel',v('tel').replace(/\D/g,'').length>=9,'Indiquez un numéro de téléphone valide.');
  chk('email',!v('email')||/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('email')),'Adresse email invalide.');
+ chk('payeur',v('payeur').replace(/\D/g,'').length>=9,'Indiquez le numéro Airtel qui a payé.');
+ chk('txid',v('txid').replace(/\s/g,'').length>=6,"Recopiez l'ID de la transaction reçu par SMS.");
  chk('ok',$('ok').checked,'Cochez cette case pour continuer.');
  if(first){var el=first==='categorie'?F.querySelector('input[name=categorie]'):(first==='ok'?$('ok'):f[first]);el.focus()}return !first}
-function txt(){var nm=[v('nom'),v('postnom'),v('prenom')].filter(Boolean).join(' ');var s='Bonjour Inuka Talent, voici mon inscription à la 2e édition.\n\nNom complet : '+nm+'\nDate de naissance : '+v('naissance').split('-').reverse().join('/')+' ('+v('age')+')\nLieu de naissance : '+v('lieu')+'\nÉglise : '+v('eglise')+'\nCatégorie : '+cat()+'\nTéléphone : '+v('tel');if(v('ville'))s+='\nVille : '+v('ville');if(v('email'))s+='\nEmail : '+v('email');return s+'\n\nJe vous envoie ma vidéo de prestation.'}
+function txt(){var nm=[v('nom'),v('postnom'),v('prenom')].filter(Boolean).join(' ');var s='Bonjour Inuka Talent, voici mon inscription à la 2e édition.\n\nNom complet : '+nm+'\nDate de naissance : '+v('naissance').split('-').reverse().join('/')+' ('+v('age')+')\nLieu de naissance : '+v('lieu')+'\nÉglise : '+v('eglise')+'\nCatégorie : '+cat()+'\nTéléphone : '+v('tel');if(v('ville'))s+='\nVille : '+v('ville');if(v('email'))s+='\nEmail : '+v('email');return s+'\n\nPaiement Airtel Money (5 USD)\nNuméro payeur : '+v('payeur')+'\nID transaction : '+v('txid')}
 function say(m,c){var s=$('st');s.textContent=m;s.className='st'+(c?' '+c:'');s.hidden=false}
 F.addEventListener('input',function(e){var t=e.target;if(t.getAttribute('aria-invalid')==='true'){err(t.id,'')}if(t.name==='categorie')err('categorie','')});
 F.addEventListener('change',function(e){if(e.target.name==='categorie')err('categorie','');if(e.target.id==='ok')err('ok','')});
-function fini(){$('dn').textContent=v('prenom');$('wa2').href='https://wa.me/'+N+'?text='+encodeURIComponent(txt());$('fz').hidden=true;$('done').hidden=false;$('done').focus();scrollTo({top:$('done').getBoundingClientRect().top+scrollY-120,behavior:'smooth'})}
+function fini(){$('dn').textContent=v('prenom');$('dt').textContent=v('txid');$('wa2').href='https://wa.me/'+N+'?text='+encodeURIComponent('Bonjour Inuka Talent, je me suis inscrit(e) sur le site ('+v('prenom')+' '+v('nom')+', ID transaction '+v('txid')+') et je n\'ai pas encore reçu la confirmation.');$('fz').hidden=true;$('done').hidden=false;$('done').focus();scrollTo({top:$('done').getBoundingClientRect().top+scrollY-120,behavior:'smooth'})}
 F.addEventListener('submit',function(e){e.preventDefault();if(!valid())return;if(F['bot-field'].value)return;
- upAge();var b=$('send');b.disabled=true;b.textContent='Envoi en cours…';
+ upAge();$('subj').value='Inscription Inuka Talent : '+v('prenom')+' '+v('nom')+' ('+cat()+') · ID '+v('txid');var b=$('send');b.disabled=true;b.textContent='Envoi en cours…';
  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(F)).toString()})
  .then(function(r){if(!r.ok)throw 0;fini()})
- .catch(function(){$('wa2').href='https://wa.me/'+N+'?text='+encodeURIComponent(txt());say("L'enregistrement en ligne n'a pas abouti. Envoyez votre inscription par WhatsApp : le message est déjà rempli.");
+ .catch(function(){$('wa2').href='https://wa.me/'+N+'?text='+encodeURIComponent(txt());say("L'enregistrement en ligne n'a pas abouti. Envoyez votre inscription par WhatsApp : le message est déjà rempli. Nous vérifions le paiement et vous confirmons dans les 24 heures.");
   var a=document.createElement('a');a.className='btn b1';a.style.marginTop='12px';a.target='_blank';a.rel='noopener';a.textContent='Envoyer mon inscription par WhatsApp';a.href=$('wa2').href;$('st').appendChild(document.createElement('br'));$('st').appendChild(a)})
  .then(function(){b.disabled=false;b.textContent='Envoyer mon inscription'})});
 })();

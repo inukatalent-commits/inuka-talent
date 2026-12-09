@@ -29,6 +29,8 @@ Alternative rapide sans GitHub : glisse-dépose le dossier sur https://app.netli
 ## Inscriptions des candidats
 - `inscription.html` : formulaire (nom, postnom, prénom, date de naissance, âge calculé, lieu de naissance, église, catégorie chant/rap/slam, téléphone, ville, email).
 - Les inscriptions sont enregistrées par **Netlify Forms** (formulaire `inscription`). Sur Netlify : *Forms* → activer la détection des formulaires, puis redéployer. Les inscriptions apparaissent dans *Forms → inscription* (export CSV possible) ; ajoute une notification par email dans *Forms → Form notifications*.
+- Paiement : le candidat paie 5 USD par Airtel Money et saisit le numéro payeur + l'ID de transaction. Renseigner le numéro Airtel Money d'Inuka Talent dans `inscription.html` (variable `AIRTEL`).
+- Recevoir les inscriptions dans Gmail : Netlify → *Forms* → *Form notifications* → *Email notification* → inukatalent@gmail.com.
 - Si l'envoi en ligne échoue, le candidat peut envoyer son inscription par WhatsApp (message déjà rempli).
 
 ## À faire une fois le domaine connu
