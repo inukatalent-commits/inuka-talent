@@ -6,4 +6,20 @@
 <style>html,body{height:100%;margin:0}body{display:flex;align-items:center;justify-content:center;background:#14122B;color:#fff;font-family:Inter,system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
 h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:72px;margin:12px 0 0;color:#DDAE4A}p{color:#cfcbc2;max-width:420px;line-height:1.6}
 a{display:inline-block;margin-top:12px;background:#DDAE4A;color:#14122B;font-weight:600;padding:12px 24px;border-radius:999px;text-decoration:none}</style></head>
-<body><main><img src="/assets/logo-flame.png" alt="" width="48" height="62"><h1>404</h1><p>Oups, cette page n'existe pas ou a été déplacée. Retourne à l'accueil pour continuer.</p><a href="/">Retour à l'accueil</a></main></body></html>
+<body><main><img src="/assets/logo-flame.png" alt="" width="48" height="62"><h1>404</h1><p>Oups, cette page n'existe pas ou a été déplacée. Retourne à l'accueil pour continuer.</p><a href="/">Retour à l'accueil</a></main><script>
+/* ===== Effet magnétique des boutons (souris uniquement) ===== */
+(function(){
+if(!window.matchMedia||!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var SEL='a.btn,button.btn,a.cta,a.back,a.wa,#don-show,#go';
+function bind(el){if(el.dataset.mag)return;el.dataset.mag='1';
+ var r=0,max=el.classList.contains('wa')?14:10,k=0.35;
+ el.addEventListener('mouseenter',function(){r=el.getBoundingClientRect();el.style.transition='translate .18s ease-out'});
+ el.addEventListener('mousemove',function(e){if(el.disabled)return;if(!r)r=el.getBoundingClientRect();
+  var x=(e.clientX-(r.left+r.width/2))*k,y=(e.clientY-(r.top+r.height/2))*k;
+  x=Math.max(-max,Math.min(max,x));y=Math.max(-max,Math.min(max,y));el.style.translate=x.toFixed(1)+'px '+y.toFixed(1)+'px'});
+ el.addEventListener('mouseleave',function(){r=0;el.style.transition='translate .55s cubic-bezier(.2,1.6,.4,1)';el.style.translate='0px 0px'});
+ addEventListener('scroll',function(){r=0},{passive:true})}
+document.querySelectorAll(SEL).forEach(bind);
+})();
+</script>
+</body></html>

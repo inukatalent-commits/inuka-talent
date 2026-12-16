@@ -286,4 +286,20 @@ var b=document.getElementById('ins'),t=document.getElementById('ins-t');if(!b||I
 b.textContent=INSCRITS+' / '+MAX;t.hidden=false})();
 </script>
 
+<script>
+/* ===== Effet magnétique des boutons (souris uniquement) ===== */
+(function(){
+if(!window.matchMedia||!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var SEL='a.btn,button.btn,a.cta,a.back,a.wa,#don-show,#go';
+function bind(el){if(el.dataset.mag)return;el.dataset.mag='1';
+ var r=0,max=el.classList.contains('wa')?14:10,k=0.35;
+ el.addEventListener('mouseenter',function(){r=el.getBoundingClientRect();el.style.transition='translate .18s ease-out'});
+ el.addEventListener('mousemove',function(e){if(el.disabled)return;if(!r)r=el.getBoundingClientRect();
+  var x=(e.clientX-(r.left+r.width/2))*k,y=(e.clientY-(r.top+r.height/2))*k;
+  x=Math.max(-max,Math.min(max,x));y=Math.max(-max,Math.min(max,y));el.style.translate=x.toFixed(1)+'px '+y.toFixed(1)+'px'});
+ el.addEventListener('mouseleave',function(){r=0;el.style.transition='translate .55s cubic-bezier(.2,1.6,.4,1)';el.style.translate='0px 0px'});
+ addEventListener('scroll',function(){r=0},{passive:true})}
+document.querySelectorAll(SEL).forEach(bind);
+})();
+</script>
 </body></html>
