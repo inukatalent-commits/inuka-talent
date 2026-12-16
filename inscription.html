@@ -145,7 +145,8 @@ section [style*="flex: 1 1 220px"],.pc,.c{transition:transform .35s ease}
 <div class="f"><label for="age">Âge *</label><input id="age" type="number" inputmode="numeric" min="5" max="99"><div class="er" id="e-age"></div></div></div>
 <div class="row"><div class="f"><label for="cat">Catégorie *</label><select id="cat"><option value="">Choisissez</option><option>Chant</option><option>Rap</option><option>Slam</option></select><div class="er" id="e-cat"></div></div>
 <div class="f"><label for="txid">ID de transaction Airtel Money *</label><input id="txid" autocomplete="off" spellcheck="false"><div class="er" id="e-txid"></div></div></div>
-<div class="f"><label for="msg">Message (facultatif)</label><textarea id="msg" style="min-height:90px" placeholder="Nom de votre groupe, église, remarque…"></textarea></div>
+<div class="f"><label for="eglise">Église fréquentée *</label><input id="eglise" placeholder="Nom de l'église et quartier ou ville"><div class="er" id="e-eglise"></div></div>
+<div class="f"><label for="msg">Message (facultatif)</label><textarea id="msg" style="min-height:90px" placeholder="Nom de votre groupe, remarque…"></textarea></div>
 <div class="btns"><button type="submit" class="btn b4" id="send" hidden>Envoyer mon inscription</button><a class="btn b1" id="wa" href="#" target="_blank" rel="noopener">Envoyer par WhatsApp</a><a class="btn b3" id="ml" href="#">Envoyer par e-mail</a></div>
 <div class="st" id="st" role="status" hidden></div>
 </form>
@@ -161,19 +162,19 @@ var acc=$('accept'),go=$('go'),suite=$('suite'),direct=!!WEB3FORMS_KEY;
 acc.addEventListener('change',function(){go.disabled=!acc.checked});
 go.addEventListener('click',function(){if(!acc.checked)return;suite.hidden=false;go.hidden=true;acc.disabled=true;$('t2').scrollIntoView({behavior:'smooth',block:'start'})});
 if(direct){$('send').hidden=false;$('wa').hidden=true;$('ml').hidden=true}
-var K=['prenom','nom','email','tel','ville','age','cat','txid'],f={};K.concat('msg').forEach(function(k){f[k]=$(k)});
+var K=['prenom','nom','email','tel','ville','age','cat','eglise','txid'],f={};K.concat('msg').forEach(function(k){f[k]=$(k)});
 function v(k){return f[k].value.trim()}
 function err(k,m){$('e-'+k).textContent=m||'';f[k].setAttribute('aria-invalid',m?'true':'false')}
 function valid(){var first=null;
  var r={prenom:v('prenom')?'':'Indiquez votre prénom.',nom:v('nom')?'':'Indiquez votre nom.',
  email:/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('email'))?'':'Indiquez une adresse e-mail valide.',
  tel:v('tel').replace(/\D/g,'').length>=9?'':'Indiquez votre numéro WhatsApp.',ville:v('ville')?'':'Indiquez votre ville.',
- age:(+v('age')>=5&&+v('age')<=99)?'':'Indiquez votre âge.',cat:v('cat')?'':'Choisissez une catégorie.',
+ age:(+v('age')>=5&&+v('age')<=99)?'':'Indiquez votre âge.',cat:v('cat')?'':'Choisissez une catégorie.',eglise:v('eglise')?'':'Indiquez votre église.',
  txid:v('txid').length>=4?'':"Indiquez l'ID de la transaction Airtel Money."};
  K.forEach(function(k){err(k,r[k]);if(r[k]&&!first)first=f[k]});if(first)first.focus();return !first}
 function text(){return 'Bonjour Inuka Talent,\n\nInscription à la 2e édition\n'+
  'Nom : '+v('prenom')+' '+v('nom')+'\nE-mail : '+v('email')+'\nWhatsApp : '+v('tel')+'\nVille : '+v('ville')+'\nÂge : '+v('age')+
- '\nCatégorie : '+v('cat')+'\nID de transaction Airtel Money : '+v('txid')+'\nConditions et règlement acceptés : oui'+(v('msg')?'\n\nMessage : '+v('msg'):'')}
+ '\nCatégorie : '+v('cat')+'\nÉglise : '+v('eglise')+'\nID de transaction Airtel Money : '+v('txid')+'\nConditions et règlement acceptés : oui'+(v('msg')?'\n\nMessage : '+v('msg'):'')}
 function upd(){var t=text();$('wa').href='https://wa.me/'+N+'?text='+encodeURIComponent(t);
  $('ml').href='mailto:'+M+'?subject='+encodeURIComponent('Inscription Inuka Talent 2 - '+v('prenom')+' '+v('nom'))+'&body='+encodeURIComponent(t)}
 function say(m,c){var s=$('st');s.textContent=m;s.className='st'+(c?' '+c:'');s.hidden=false}
